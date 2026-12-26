@@ -80,9 +80,9 @@ Developer building full-stack web applications, responsive UI/UX experiences, an
 
 ## Education
 
-- **Degree / Program:** *Add your degree (e.g., B.Tech in Computer Science)*  
-- **Institution:** *Add your college / university name*  
-- **Duration:** *e.g., 2023 – 2027*
+- **Degree / Program:** *B.Tech in Computer Science*  
+- **Institution:** *Techno Inida University, West Bengal*  
+- **Duration:** *2024 – 2028*
 
 ---
 
